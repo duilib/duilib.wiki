@@ -59,3 +59,6 @@ cctv：
 
 zoomcloud：
     Zoom 视频会议
+
+搜狗：
+    搜狗手机助手
